@@ -11,6 +11,8 @@ sesi05/  lab.ipynb           Transformasi data: scaling, encoding (Sesi 5)
 sesi06/  lab.ipynb           Reshaping: pivot_table, melt, unstack (Sesi 6)
          contoh-output.ipynb Contoh pengumpulan parsial — bukan kunci jawaban
 sesi08/  lab.ipynb           Notebook jawaban UTS (Sesi 8) — kosong, tanpa kunci
+sesi09/  lab.ipynb           Join, merge, concat (Sesi 9) + ecommerce_customers.csv
+sesi10/  lab.ipynb           Latihan agregasi & group-by (Sesi 10) + ecommerce_customers.csv
 ecommerce_transactions.csv   Dataset latihan (sintetis, 500 baris)
 ```
 
