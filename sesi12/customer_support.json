@@ -1,0 +1,72 @@
+[
+ {
+  "ticket_id": "TCK-1001",
+  "order_id": "TR002",
+  "channel": "chat",
+  "status": "closed",
+  "days_open": 2
+ },
+ {
+  "ticket_id": "TCK-1002",
+  "order_id": "TR015",
+  "channel": "email",
+  "status": "open",
+  "days_open": 5
+ },
+ {
+  "ticket_id": "TCK-1003",
+  "order_id": "TR072",
+  "channel": "chat",
+  "status": "closed",
+  "days_open": 1
+ },
+ {
+  "ticket_id": "TCK-1004",
+  "order_id": "TR013",
+  "channel": "email",
+  "status": "open",
+  "days_open": 7
+ },
+ {
+  "ticket_id": "TCK-1005",
+  "order_id": "TR015",
+  "channel": "phone",
+  "status": "closed",
+  "days_open": 3
+ },
+ {
+  "ticket_id": "TCK-1006",
+  "order_id": "TR013",
+  "channel": "chat",
+  "status": "closed",
+  "days_open": 4
+ },
+ {
+  "ticket_id": "TCK-1007",
+  "order_id": "TR999",
+  "channel": "email",
+  "status": "open",
+  "days_open": 9
+ },
+ {
+  "ticket_id": "TCK-1008",
+  "order_id": "TR013",
+  "channel": "chat",
+  "status": "closed",
+  "days_open": 2
+ },
+ {
+  "ticket_id": "TCK-1009",
+  "order_id": "TR040",
+  "channel": "phone",
+  "status": "closed",
+  "days_open": 1
+ },
+ {
+  "ticket_id": "TCK-1010",
+  "order_id": "TR888",
+  "channel": "email",
+  "status": "open",
+  "days_open": 6
+ }
+]

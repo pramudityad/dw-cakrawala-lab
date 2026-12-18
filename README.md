@@ -13,6 +13,8 @@ sesi06/  lab.ipynb           Reshaping: pivot_table, melt, unstack (Sesi 6)
 sesi08/  lab.ipynb           Notebook jawaban UTS (Sesi 8) — kosong, tanpa kunci
 sesi09/  lab.ipynb           Join, merge, concat (Sesi 9) + ecommerce_customers.csv
 sesi10/  lab.ipynb           Latihan agregasi & group-by (Sesi 10) + ecommerce_customers.csv
+sesi11/  lab.ipynb           Integrasi CSV, JSON, SQLite (Sesi 11) + support.json + shipping.db + customers.csv
+sesi12/  lab.ipynb           Validasi & kualitas data (Sesi 12) + seluruh sumber integrasi
 ecommerce_transactions.csv   Dataset latihan (sintetis, 500 baris)
 ```
 
