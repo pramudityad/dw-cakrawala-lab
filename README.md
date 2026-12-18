@@ -14,7 +14,9 @@ sesi08/  lab.ipynb           Notebook jawaban UTS (Sesi 8) — kosong, tanpa kun
 sesi09/  lab.ipynb           Join, merge, concat (Sesi 9) + ecommerce_customers.csv
 sesi10/  lab.ipynb           Latihan agregasi & group-by (Sesi 10) + ecommerce_customers.csv
 sesi11/  lab.ipynb           Integrasi CSV, JSON, SQLite (Sesi 11) + support.json + shipping.db + customers.csv
+         jawaban.ipynb        Contoh pengerjaan Sesi 11 (Tugas Bagian A: integrasi)
 sesi12/  lab.ipynb           Validasi & kualitas data (Sesi 12) + seluruh sumber integrasi
+         jawaban.ipynb        Contoh pengerjaan Sesi 12 (validasi, kelengkapan, usulan perbaikan)
 ecommerce_transactions.csv   Dataset latihan (sintetis, 500 baris)
 ```
 
